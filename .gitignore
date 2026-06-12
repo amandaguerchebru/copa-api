@@ -1,0 +1,4 @@
+# tudo que estiver aqui, o github irá ignorar, ou seja, não irá subir para o repositório
+.env 
+/vendor/ 
+*.log
